@@ -1,19 +1,19 @@
 version: '3'
 services:
-  chrome:
+  chromium:
     build: .
-    container_name: cypress-chrome
-    command: cypress run --browser chrome
+    container_name: playwright-chromium
+    working_dir: /app
+    command: npx playwright test --project=chromium
     volumes:
-      - ./cypress:/cypress
-      - ./package.json:/package.json
-      - ./cypress.config.js:/cypress.config.js
+      - ./playwright:/app/playwright
+      - ./playwright.config.js:/app/playwright.config.js
 
-  electron:
+  firefox:
     build: .
-    container_name: cypress-electron
-    command: cypress run
+    container_name: playwright-firefox
+    working_dir: /app
+    command: npx playwright test --project=firefox
     volumes:
-      - ./cypress:/cypress
-      - ./package.json:/package.json
-      - ./cypress.config.js:/cypress.config.js
+      - ./playwright:/app/playwright
+      - ./playwright.config.js:/app/playwright.config.js

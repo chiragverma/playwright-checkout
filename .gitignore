@@ -1,5 +1,5 @@
 node_modules/
 .DS_Store
-cypress/videos/
-cypress/screenshots/
+playwright-report/
+test-results/
 .env

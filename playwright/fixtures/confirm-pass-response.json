@@ -1,0 +1,37 @@
+{
+  "id": "ppage_1L8gPyCJR1nkic2WXBid8j6Q",
+  "account_settings": {
+    "account_id": "acct_1HF0gZCJR1nkic2W",
+    "assets": {
+      "icon": "https://stripe-camo.global.ssl.fastly.net/63f4ec8cbe3d41be42a10161d3a86d3a3bda2d541052dc077e4d5e164c3386e1/68747470733a2f2f66696c65732e7374726970652e636f6d2f66696c65732f4d44423859574e6a64463878534559775a317044536c4978626d7470597a4a5866475a666447567a6446394163456c304f453952576e5a7652454a545330566f4d47564d62464e34546b38303063713345486f6c71",
+      "logo": null,
+      "use_logo": false
+    },
+    "branding": {
+      "background_color": "#ffffff",
+      "border_style": "default",
+      "button_color": "#343145",
+      "font_family": "default"
+    },
+    "country": "US",
+    "display_name": "Powdur",
+    "privacy_policy_url": "https://powdur.me/privacy",
+    "specified_commercial_transactions_act_url": null,
+    "statement_descriptor": "Powdur",
+    "support_email": "support@powdur.me",
+    "support_phone": "+19712798854",
+    "support_url": "https://powdur.me/support",
+    "terms_of_service_url": "https://powdur.me/terms"
+  },
+  "livemode": false,
+  "locale": "en",
+  "mode": "payment",
+  "payment_intent": {
+    "id": "pi_3L8gPzCJR1nkic2W1zFKZR4W",
+    "object": "payment_intent",
+    "amount": 19400,
+    "status": "succeeded"
+  },
+  "state": "succeeded",
+  "success_url": "http://checkout.stripe.dev/success"
+}

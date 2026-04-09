@@ -8,11 +8,11 @@ on:
 
 jobs:
 
-  cypress:
+  playwright:
 
     runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@v6.0.2
-    - name: Run Cypress Tests
+    - name: Run Playwright Tests
       run: docker compose up

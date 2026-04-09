@@ -1,25 +1,42 @@
 # Boiler plate for testing UI and mocking Stripe API - https://checkout.stripe.dev/preview
 
-This uses Cypress, Docker, Mocking APIs and Github actions
+This uses Playwright, Docker, Mocking APIs and Github actions
 
 Tests runs automatically on new commits and there is a also a manual workflow in the Actions as well where the tests can be triggered manually
 
 
-![alt text](https://github.com/chiragverma/cypress-checkout/blob/master/StripePage.png)
+![alt text](https://github.com/chiragverma/playwright-checkout/blob/master/StripePage.png)
 
 
 # To run tests locally:
 
 ```
-git clone https://github.com/chiragverma/cypress-checkout.git
+git clone https://github.com/chiragverma/playwright-checkout.git
 ```
 
 ```
-cd cypress-checkout
+cd playwright-checkout
 ```
 
 ```
-npx cypress run
+npm install
+```
+
+```
+npx playwright install
+```
+
+```
+npx playwright test
+```
+
+To run on a specific browser:
+```
+npx playwright test --project=chromium
+```
+
+```
+npx playwright test --project=firefox
 ```
 
 # To run tests locally on docker:
@@ -29,7 +46,7 @@ docker-compose up
 ```
 
 # To trigger tests manually on the CI:
-Go to https://github.com/chiragverma/cypress-checkout/actions and trigger the manual workflow
+Go to https://github.com/chiragverma/playwright-checkout/actions and trigger the manual workflow
 
 # Performance Tests Using K6
 

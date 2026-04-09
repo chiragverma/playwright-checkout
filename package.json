@@ -1,15 +1,16 @@
 {
-  "name": "cypress-checkout",
+  "name": "playwright-checkout",
   "version": "1.0.0",
-  "description": "Cypress E2E test suite for Stripe Checkout payment flows",
+  "description": "Playwright E2E test suite for Stripe Checkout payment flows",
   "scripts": {
-    "test": "cypress run",
-    "test:open": "cypress open",
-    "test:chrome": "cypress run --browser chrome",
-    "test:headed": "cypress run --headed"
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:ui": "playwright test --ui"
   },
   "license": "ISC",
   "devDependencies": {
-    "cypress": "^15.13.1"
+    "@playwright/test": "^1.49.0"
   }
 }
